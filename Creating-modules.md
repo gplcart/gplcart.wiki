@@ -8,4 +8,6 @@ You'll get the following structure: `/system/modules/example/Example.php`. `Exam
 
 `Example.php` must contain one class `Example`. The class must contain public method `info()`. This method must return an array of module information (version, core etc.) and some optional settings.
 
+[See an example](https://gist.github.com/gplcart/c538bbb4150228831ea9ad276c953e3f)
+
 That's it! You just created a blank module that actually does nothing but should be at least visible on `admin/module`
