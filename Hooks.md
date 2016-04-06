@@ -13,4 +13,4 @@ Some of cases when you can use hooks:
 
 ...many other things
 
-See list of predefined core hooks
+[List of predefined core hooks](https://github.com/gplcart/gplcart/wiki/Predefined-core-hooks)
