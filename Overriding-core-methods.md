@@ -15,8 +15,9 @@ and write:
 
         public function dashboard()
         {
-            parent::dashboard(); // Keep default stuff, we just want to add a message...
             $this->setMessage('Hello! I'm custom message from overridden method!');
+            
+            parent::dashboard(); // Keep default stuff, we just want to add a message...
         }
     }
 
